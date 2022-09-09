@@ -1,6 +1,6 @@
 *This is the group contract between members of group cs-22-dat-5-05 (Dat-5-05) *
 
-##### Team Culture  
+## Team Culture  
 Learning is the main goal of this semester.
 
 §1 Communication is key. This is the main concern aside from learning. Update each other as soon as possible.  
@@ -12,36 +12,26 @@ Learning is the main goal of this semester.
 §7 Friday beverage. Each Friday we will drink a beer, soda or similar together at the end of the day in Jægerstuen.  
 §8 At the end of every week a reevaluation meeting is held. Mainly to prevent future internal conflicts and reevaluating the group contract.
 
-##### Professional
+## Professional
 
-§1 We work together for coursework.
-
-§2 Without compromising the courses, we will aim for the best project we can make.
-
-§3 The project will be written in English.
-
+§1 We work together for coursework.  
+§2 Without compromising the courses, we will aim for the best project we can make.  
+§3 The project will be written in English.  
 §4 It's good to ask stupid questions.
 
 ##### Attendance
 
-§1 The workday starts at 8:00 to 16:00. Sebastian and Gustav arrive at 8:30.
-
-§2 Everyone leaves at the same time.
-
-§3 Everyone has the right to a week (5 days) of vacation from project work. At least two weeks' notice must be given. No vacation two weeks before project deadline.
-
-§4 In case of sickness you update the group daily, before the workday starts.
-
+§1 The workday starts at 8:00 to 16:00. Sebastian and Gustav arrive at 8:30.  
+§2 Everyone leaves at the same time.  
+§3 Everyone has the right to a week (5 days) of vacation from project work. At least two weeks' notice must be given. No vacation two weeks before project deadline.  
+§4 In case of sickness you update the group daily, before the workday starts.  
 §5 Every day at university unless other plans are agreed upon during the week.
 
 ##### Conflicts
 
-§1 Problems in the group are handled first through a group meeting. Second time, the problem is handled together with the supervisor. Third time, the problem is handled together with the semester coordinator. If the problems continue hereafter, the group will discuss the continued group membership.
-
-§2 If any conflict arises, an impartial mediator from the group will be chosen.
-
-§3 In general the group is professional; personal problems will be kept to a minimum.
-
+§1 Problems in the group are handled first through a group meeting. Second time, the problem is handled together with the supervisor. Third time, the problem is handled together with the semester coordinator. If the problems continue hereafter, the group will discuss the continued group membership.  
+§2 If any conflict arises, an impartial mediator from the group will be chosen.  
+§3 In general the group is professional; personal problems will be kept to a minimum.  
 §4 'The Final Chance' following discussions about continued inclusion in the group, should be stated loud and clear. If the member in question continues his or her bad behavior after this, the remaining group members get to vote on immediate termination.
 
 ##### Tools
