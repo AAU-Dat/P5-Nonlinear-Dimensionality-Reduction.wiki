@@ -1,9 +1,6 @@
-# Group contract
-
 *This is the group contract between members of group cs-22-dat-5-05 (Dat-5-05) *
 
-##### Team Culture
-
+##### Team Culture  
 Learning is the main goal of this semester.
 
 §1 Communication is key. This is the main concern aside from learning. Update each other as soon as possible.
