@@ -3,20 +3,13 @@
 ##### Team Culture  
 Learning is the main goal of this semester.
 
-§1 Communication is key. This is the main concern aside from learning. Update each other as soon as possible.
-
-§2 There's room for fun, and we will not let it distract us from our goals.
-
-§3 No one has learned anything, until everyone has learned it.
-
-§4 The group roles will rotate amongst the team members.
-
-§5 Failure is the greatest teacher, forgive each other when we fail.
-
-§6 For the project exam all team members will wear a stylish shirt and a tie/butterfly.
-
-§7 Friday beverage. Each Friday we will drink a beer, soda or similar together at the end of the day in Jægerstuen.
-
+§1 Communication is key. This is the main concern aside from learning. Update each other as soon as possible.  
+§2 There's room for fun, and we will not let it distract us from our goals.  
+§3 No one has learned anything, until everyone has learned it.  
+§4 The group roles will rotate amongst the team members.  
+§5 Failure is the greatest teacher, forgive each other when we fail.  
+§6 For the project exam all team members will wear a stylish shirt and a tie/butterfly.  
+§7 Friday beverage. Each Friday we will drink a beer, soda or similar together at the end of the day in Jægerstuen.  
 §8 At the end of every week a reevaluation meeting is held. Mainly to prevent future internal conflicts and reevaluating the group contract.
 
 ##### Professional
