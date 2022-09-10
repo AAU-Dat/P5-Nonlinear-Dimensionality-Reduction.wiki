@@ -1,4 +1,4 @@
-*This is the group contract between members of group cs-22-dat-5-05 (Dat-5-05) *
+*This is the group contract between members of group cs-22-dat-5-05 (Dat-5-05)*
 
 ## Team Culture  
 Learning is the main goal of this semester.
