@@ -48,6 +48,6 @@ People may prioritize work for time, so long as they work on their own time.
 | --------------------------- | --------------- | ----------------------- |
 | Daniel Runge Petersen       | +45 23 92 23 21 | dpet20@student.aau.dk   |
 | Gustav Svante Graversen     | +45 71 94 77 79 | ggrave16@student.aau.dk |
-| Lars Hansen                 | +45 20 57 93 19 | leha20@student.aau.dk   |
+| Lars Emanuel Hansen         | +45 20 57 93 19 | leha20@student.aau.dk   |
 | Raymond Kacso               | +45 71 61 75 15 | rkacso20@student.aau.dk |
 | Sebastian Aaholm            | +45 21 18 68 03 | saahol20@student.aau.dk |
