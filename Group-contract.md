@@ -19,7 +19,7 @@ Learning is the main goal of this semester.
 §3 The project will be written in English.  
 §4 It's good to ask stupid questions.
 
-##### Attendance
+## Attendance
 
 §1 The workday starts at 8:00 to 16:00. Sebastian and Gustav arrive at 8:30.  
 §2 Everyone leaves at the same time.  
@@ -27,22 +27,22 @@ Learning is the main goal of this semester.
 §4 In case of sickness you update the group daily, before the workday starts.  
 §5 Every day at university unless other plans are agreed upon during the week.
 
-##### Conflicts
+## Conflicts
 
 §1 Problems in the group are handled first through a group meeting. Second time, the problem is handled together with the supervisor. Third time, the problem is handled together with the semester coordinator. If the problems continue hereafter, the group will discuss the continued group membership.  
 §2 If any conflict arises, an impartial mediator from the group will be chosen.  
 §3 In general the group is professional; personal problems will be kept to a minimum.  
 §4 'The Final Chance' following discussions about continued inclusion in the group, should be stated loud and clear. If the member in question continues his or her bad behavior after this, the remaining group members get to vote on immediate termination.
 
-##### Tools
+## Tools
 
 **GitHub** is the main tool - we use repos, wiki, issues, and projects to work in an Agile manner. **Discord** is the primary tool for team communication, and **Mail** is the tool for communication with supervisor.
 
-### Miscellaneous Notes
+## Miscellaneous Notes
 
 People may prioritize work for time, so long as they work on their own time.
 
-#### Telephone and mail
+### Telephone and mail
 
 | Name                        | Telephone       | Email                   |
 | --------------------------- | --------------- | ----------------------- |
