@@ -3,7 +3,7 @@ _"One way to solve the problems of high dimensions is to first reduce the dimens
 ## Introduction
 Factor analysis (FA) aims to reduce dimensionality of data by correlating the observed variables into fewer unobserved (latent) variables, called factors, where each variable supplies part of the weight of the factor. 
 
-To determine interrelationships between items in the data by looking at the variance and covariance and partitioning the variance into two types of variances: common and unique. Intuitively, related items have stronger mathematical correlations, and can thus be grouped with less loss of information upon dimensional reduction.
+Determining interrelationships between items in the data, FA looks at the variance and covariance and partitioning the variance into two types: common and unique. Intuitively, related items have stronger mathematical correlations, and can thus be grouped with less loss of information upon dimensional reduction.
 
 In general, two categories of FA exist. Exploratory FA (EFA) and Confirmatory FA (CFA). EFA attempts to discover or determine underlying structures or pull insight from data using a correlation/component matrix, while CFA tests data against a hypothesized data structure, which may be extracted from prior EFA, using model equations (or matrix).
 
