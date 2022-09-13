@@ -41,13 +41,11 @@ When the number of factors and analysis model are determined, Factor Rotation he
 
 See: https://stats.oarc.ucla.edu/spss/seminars/introduction-to-factor-analysis/a-practical-introduction-to-factor-analysis/ for full details.
 
-## Example
-Dimensionality reduction for better continued work on the data, or for simplification of the data.  
-Latent variables discovery of metrics which are not directly measurable on their own, for example empathy.  
+## Examples
+Dimensionality reduction for better continued work on the data, or for simplification of the data. For example, book or restaurant reviews where aggregate data may be simpler to relate to for humans.
 
+Latent variables discovery of metrics which are not directly measurable on their own, for example empathy.
 
-## Works on
-numbers
 
 ## Sources
 Dimensionality Reduction Using Factor Analysis by Khosla, Nitin  
