@@ -51,4 +51,5 @@ Latent variables discovery of metrics which are not directly measurable on their
 Dimensionality Reduction Using Factor Analysis by Khosla, Nitin  
 [A practical introduction to exploratory Factor Analysis](https://stats.oarc.ucla.edu/spss/seminars/introduction-to-factor-analysis/a-practical-introduction-to-factor-analysis/)  
 [Confirmatory Factor Analysis (CFA)](https://stats.oarc.ucla.edu/r/seminars/rcfa/)  
-[Intro guide to Factor Analysis (python)](https://medium.com/@hongwy1128/intro-guide-to-factor-analysis-python-84dd0b0fd729)
+[Intro guide to Factor Analysis (python)](https://medium.com/@hongwy1128/intro-guide-to-factor-analysis-python-84dd0b0fd729)  
+https://www.youtube.com/watch?v=Jkf-pGDdy7k
