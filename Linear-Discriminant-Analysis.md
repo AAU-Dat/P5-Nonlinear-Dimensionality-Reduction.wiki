@@ -1,4 +1,4 @@
-
+```
 __Introduction__:
 Dimensionality reduction can be aquired through several methods, for instance: linear and non-linear methods. Here, the *linear* method LDA will be presented.
 
@@ -90,3 +90,4 @@ The within-class variance($S_W$)
 [6] https://papers.nips.cc/paper/2004/file/86ecfcbc1e9f1ae5ee2d71910877da36-Paper.pdf
 
 [7] https://sthalles.github.io/fisher-linear-discriminant/
+```
