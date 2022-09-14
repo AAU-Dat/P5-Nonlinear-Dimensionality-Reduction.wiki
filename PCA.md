@@ -7,7 +7,7 @@ If we only have asked two cells it is easy to visualize in a graph. If we have t
 ### Step 1 Normalising
 ---
 Here we find the average of the column and subtract it from the original column. 
-$\bar{x} = \frac{1}{N}\sum_{n=1}^N x_n$
+$\bar{x} = \frac{1}{N}\Sigma_{n=1}^N x_n$
 
 ### Step 2 Covariance matrix
 ---
