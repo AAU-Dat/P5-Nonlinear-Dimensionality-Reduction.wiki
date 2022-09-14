@@ -1,4 +1,3 @@
-```
 __Introduction__:
 Dimensionality reduction can be aquired through several methods, for instance: linear and non-linear methods. Here, the *linear* method LDA will be presented.
 
@@ -23,10 +22,10 @@ Now the algorithm for computing LDA will be presented. Formulas will be omitted.
 1. From a set of $N$ observations $[x_i]^{N}_{i=1}$ , each of which is represented as a row of length $M$. Thus the data matrix $X$ ($N \times M$) can be written as:
 ![[Pasted image 20220913223305.png]]
 
-2. Calculate the mean for each class $\mu_i$ ($1 \times M$)
-3. Calculate the mean for all the data $\mu$ ($1 \times M$)
-4. Calculate the between-class matrix $S_B$ ($M \times M$)
-5. Calculate the within-class matrix $S_W$ ($M \times M$)
+2. Calculate the mean for each class $\mu_i$ ($1\times M$)
+3. Calculate the mean for all the data $\mu$ ($1\times M$)
+4. Calculate the between-class matrix $S_B$ ($M\times M$)
+5. Calculate the within-class matrix $S_W$ ($M\times M$)
 6. Calculate the transforming matrix $W$
 7. Calculate the eigenvalues $\lambda$ and eigenvectors $V$ for $W$
 8. Sort the eigenvectors in descending order according to their corresponding eigenvalues. The first $k$ eigenvectors will be used as a lower dimensional space ($V_k$)
@@ -53,19 +52,19 @@ The between-class variance($S_B$):
 
 We denote $S{_B}_{i}$  as the between-class variance for the $i^{th}$ class. It is expressed as the squared difference between the $i^{th}$ class mean ($\mu_i$) and the total mean ($\mu$).  Formally we write this as
 
-$(m_i - m)^2$,
+$(m_i-m)^2$,
 
-where $m_i$ is the projection of $\mu_{i}$, as is calculated by $m_i$=$W^{T}\mu_{i}$, where $W$ is the transformation matrix. $m$ is the total mean $1 \times M$ vector.
+where $m_i$ is the projection of $\mu_{i}$, as is calculated by $m_i$=$W^{T}\mu_{i}$, where $W$ is the transformation matrix. $m$ is the total mean $1\times M$ vector.
 
 Computing the mean for the $i^{th}$ class is done as follows:
 
 
-$\mu_{j}$ = $\frac{1}{n_j}$$\sum\limits_{x_{i} \in \omega_{j}} x_i$,
+$\mu_{j}$ = $\frac{1}{n_j}$ $\sum\limits_{x_{i} \in \omega_{j}} x_i$,
 and for the total mean respectively:
 
-$\mu$=$\sum\limits_{i=1}^{c} \frac{n_i}{N}\mu_{i}$
+$\mu$ = $\sum\limits_{i=1}^{c}\frac{n_i}{N}\mu_{i}$
 
-The rest of the formula for $S{_B}$, namely, $(\mu_i - \mu)(\mu_i - \mu)^T$ constitutes the distance between the mean of the $i^{th}$ class and the total mean, which accounts for one between-class variance instance. For the total between-class variance
+The rest of the formula for $S{_B}$, namely, $(\mu_i-\mu)(\mu_i-\mu)^T$ constitutes the distance between the mean of the $i^{th}$ class and the total mean, which accounts for one between-class variance instance. For the total between-class variance
 
 We assume that we have a data matrix $X$ = {$x_1, x_2, .... x_N$} where $x_i$ represents the $i^{th}$ observation, and $N$ represents the total number of observations. Each observation is represented in $M$ dimensions, which can be written as $x_i  \in R^M$ 
 
@@ -90,4 +89,3 @@ The within-class variance($S_W$)
 [6] https://papers.nips.cc/paper/2004/file/86ecfcbc1e9f1ae5ee2d71910877da36-Paper.pdf
 
 [7] https://sthalles.github.io/fisher-linear-discriminant/
-```
