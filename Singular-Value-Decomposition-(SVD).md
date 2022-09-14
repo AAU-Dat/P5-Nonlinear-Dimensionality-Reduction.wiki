@@ -87,9 +87,14 @@ SVD is can be used on a lot of different types of data, as it's main purpose is 
 ### Sources
 ---
 [Article](https://towardsdatascience.com/understanding-singular-value-decomposition-and-its-application-in-data-science-388a54be95d)
+
 [YouTube](https://www.youtube.com/watch?v=nbBvuuNVfco)
+
 [YouTube 2](https://www.youtube.com/watch?v=gXbThCXjZFM)
+
 [YouTube 3](https://www.youtube.com/watch?v=rYz83XPxiZo)
+
 [MIT](https://computationalthinking.mit.edu/Spring21/pca/)
+
 [Computation of the SVD](https://web.mit.edu/be.400/www/SVD/Singular_Value_Decomposition.htm)
 
