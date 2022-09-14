@@ -21,7 +21,7 @@ SVD, is a well used and general purpose useful tools for linear algebra, for dat
 ### Algorithm
 ---
 The basis for the SVD, is that a Matrix $X$ can be written into three simple matrices, as seen below:
-$X=
+$$X=
 \left(\begin{array}{cc} 
 | & | & |\\
 x_1 & x_2 & x_m \\
@@ -48,10 +48,10 @@ u_1 & u_2 & u_n \\
  & ... & 
 \end{array}\right)
 = \hat{U}\hat{\Sigma}V^T
-$
+$$
 Where:
-$U^TU=I_{n*n}$
-$V^TV=I_{m*m}$
+$$U^TU=I_{n*n}$$
+$$V^TV=I_{m*m}$$
 (Meaning that $U$ and $V$ are orthogonal)
 
 - Where $X$ is the data matrix, that can be written as the product of three matrices, $U\Sigma V^T$, $U$ is information on the column space of $X$, $V$ is information in the row space of $X$, and $\Sigma$ is a diagonal matrix that tells how important the different columns of $U$ and $V$ are.
