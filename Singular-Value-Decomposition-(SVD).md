@@ -69,7 +69,7 @@ $$
 		- This is called the "Economy SVD"
 
 - To get the matrices $U \Sigma V^T$, is by decomposing the matrix $X$.
-	- Calculating the SVD consists of finding the eigenvalues and eigenvectors of $XX^T$ and $X^TX$. The eigenvectors of $X^TX$ make up the columns of $V$ , the eigenvectors of $XX^T$  make up the columns of $U$. Also, the singular values in $\Sigma$ are square roots of eigenvalues from $AAT$ or $X^TX$.  The singular values are the diagonal entries of the $\Sigma$ matrix and are arranged in descending order. The singular values are always real numbers. If the matrix $X$ is a real matrix, then $U$ and $V$ are also real.
+	- Calculating the SVD consists of finding the eigenvalues and eigenvectors of $XX^T$ and $X^TX$. The eigenvectors of $X^TX$ make up the columns of $V$ , the eigenvectors of $XX^T$  make up the columns of $U$. Also, the singular values in $\Sigma$ are square roots of eigenvalues from $XXT$ or $X^TX$.  The singular values are the diagonal entries of the $\Sigma$ matrix and are arranged in descending order. The singular values are always real numbers. If the matrix $X$ is a real matrix, then $U$ and $V$ are also real.
 
 Notice how there are $m$ columns in the $X$ matrix, and $n$ columns in the $u$ matrix, this means that only the columns up to $m$ are relevant, because of something to do with the $\sigma$ matrix.
 - $=\sigma_1 u_1 v_1^T +\sigma_2 u_2 v_2^T + ... + \sigma_m u_m v_m^T + 0$ 
