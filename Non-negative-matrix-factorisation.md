@@ -12,6 +12,7 @@ If the the matrix a is of the size n X m then the new matrixes will be of the si
 
 ## How do we find W and H?
 This is essentially a optimization problem where we look for the best possible W and H to aproximate. This can in the case of a rank r factorisation be described like this mathmathically.
+
 $$ minimize \; ||A-WH||_{F}^2 $$ 
 
 such that  W $\geq$ 0 and H $\geq$ 0 
