@@ -1,5 +1,5 @@
 ## PCA
-Principal Component Analysis is a method that analysis data, it is used for dimensional reduction, data visualising and more. The sole purpose of PCA is to find the principal components that describes the most variation in the data. 
+Principal Component Analysis is a method that analysis data, it is used for dimensional reduction, data visualising and more. The sole purpose of PCA is to find the principal components that describes the most variation in the data another way of saying this is PCA represent the data in new axes in a coordinate system.
 
 If we have a data-set of cells, we don't know what type of cells they are, but we know how many types of cells there is. In this example we give them some sugar. Each column describes how much a cell grows.
 If we only have asked two cells it is easy to visualize in a graph. If we have three cells, we could either visualize it with a 3d-graph or draw three 2d-graph to see if there is any correlation. If there is more than 3 cells it becomes more difficult to do by plotting the data into one graph, and the amount of 2d-graph that shows all the data would be too much to look at. This is where PCA becomes handy. To do PCA there are some steps to follow. 
