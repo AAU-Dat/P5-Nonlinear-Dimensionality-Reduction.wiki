@@ -29,5 +29,6 @@ We can now transform the data into the linear combinations we made by $P=(X-\bar
 
 
 ##Sources
+---
 Christopher M. Bishop. Pattern Recognition and Machine Learning. Information Science
 and Statistics. New York: Springer, 2006. 738 pp. isbn: 978-0-387-31073-2.
