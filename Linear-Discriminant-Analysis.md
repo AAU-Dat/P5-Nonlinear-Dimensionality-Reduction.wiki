@@ -19,7 +19,7 @@ In one equation, $LDA = \frac{Variance_{BetweenClass}}{Variance_{WithinClass}}$ 
 **Algorithm to compute LDA**:
 Now the algorithm for computing LDA will be presented. Formulas will be omitted. They can be found in [2].
 
-1. From a set of $N$ observations $[x_i]^{N}_{i=1}$ , each of which is represented as a row of length $M$. Additionally the observations are stored in the data matrix $X$ ($N \times M$)
+1. From a set of $N$ observations $[x_i]^{N}_{i=1}$ , each of which is represented as a row of length $M$. Additionally the observations are stored in the data matrix $X$ ( $N \times M$ )
 2. Calculate the mean for each class $\mu_i$ ( $1 \times M$ )
 3. Calculate the mean for all the data $\mu$ ( $1 \times M$ )
 4. Calculate the between-class matrix $S_B$ ( $M \times M$ )
@@ -27,11 +27,19 @@ Now the algorithm for computing LDA will be presented. Formulas will be omitted.
 6. Calculate the transforming matrix $W$
 7. Calculate the eigenvalues $\lambda$ and eigenvectors $V$ for $W$
 8. Sort the eigenvectors in descending order according to their corresponding eigenvalues. The first $k$ eigenvectors will be used as a lower dimensional space ( $V_k$ )
-9. Project the original data mtrix $X$ onto $V_k$ 
+9. Project the original data matrix $X$ onto $V_k$ 
+
+
+__Note__:
+The algorithm that is shown works for the class-independent technique. In the **class-independent** (CI) only one global transformation matrix is calculated, and all of the observations are projected on the eigenvectors. For the **class-dependent** (CD) technique the within-class matrix, tranformation matrix, eigenvalues and eigenvectors need to be computed. Then each observation should be projected onto the class' lower dimensional space. 
+
+Key takeway: CD is computationally more expensive than CI, and it may affect the singulairty of the within-class matrices.[2] Other sources [8][9] suggest that CD is more precise because the transformation matrix is calculated in terms of the discrimination information that is contained in the respective class, instead of one singular transformation matrix constructed for all the classes.
 
 
 
-**Potential Problems**:
+
+**Potential Problems**: (*The problems can be fixed as there are solutions contained in [2], but also other sources*)
+
 LDA does not work on non-linearly separable classes - that is, if the means of the classes are approximately equal, then the between-class variance and covariance matrix will be zero, which means that no projection onto a lower dimension will be accomplished.
 
 
@@ -43,12 +51,34 @@ Another problem which can be encountered while applying LDA is the *Singularity*
 For optimal performance, LDA assumes that the data has a normal distribution and that the classes have equal covariances. However, reserach shows that it could also do some decent work without the aforementioned assumptions.[5]
 
 
+**Refs and Further reading**:
+
+[1] https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.735.8417&rep=rep1&type=pdf
+
+[2] http://usir.salford.ac.uk/id/eprint/52074/1/AI_Com_LDA_Tarek.pdf
+
+[3] https://www.kdnuggets.com/2017/04/must-know-curse-dimensionality.html
+
+[4] https://link.springer.com/content/pdf/10.1007/978-0-387-78189-1.pdf
+
+[5] https://en.wikipedia.org/wiki/Linear_discriminant_analysis
+
+[6] https://papers.nips.cc/paper/2004/file/86ecfcbc1e9f1ae5ee2d71910877da36-Paper.pdf
+
+[7] https://sthalles.github.io/fisher-linear-discriminant/
+
+
+[8] https://www.eurasip.org/Proceedings/Eusipco/Eusipco2014/HTML/papers/1569926695.pdf
+
+[9] https://journal.xidian.edu.cn/xdxb/EN/abstract/abstract11596.shtml
+
+
 
 __The math behind__: (gave up - too much to write. Just look at [2]) 
 
 The between-class variance( $S_B$ ):
 
-We denote $S{\_B}\_{i}$  as the between-class variance for the $i^{th}$ class. It is expressed as the squared difference between the $i^{th}$ class mean ( $\mu_i$ ) and the total mean ( $\mu$ ).  Formally we write this as
+We denote $S{_B}_{i}$  as the between-class variance for the $i^{th}$ class. It is expressed as the squared difference between the $i^{th}$ class mean ( $\mu_i$ ) and the total mean ( $\mu$ ).  Formally we write this as
 
 $(m_i-m)^2$,
 
@@ -73,17 +103,24 @@ $N$ is calculated as $\sum^{c}_{i=1} n_i$
 The within-class variance( $S_W$ )
 
 
-**Refs and Further reading**:
-[1] https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.735.8417&rep=rep1&type=pdf
+(. . .)
 
-[2] http://usir.salford.ac.uk/id/eprint/52074/1/AI_Com_LDA_Tarek.pdf
 
-[3] https://www.kdnuggets.com/2017/04/must-know-curse-dimensionality.html
+Algorithm for class-dependent LDA:
 
-[4] https://link.springer.com/content/pdf/10.1007/978-0-387-78189-1.pdf
+1. From a set of $N$ observations $[x_i]^{N}_{i=1}$ , each of which is represented as a row of length $M$. Additionally the observations are stored in the data matrix $X$ ( $N \times M$ )
+2. Calculate the mean for each class $\mu_i$ ( $1 \times M$ )
+3. Calculate the mean for all the data $\mu$ ( $1 \times M$ )
+4. Calculate the between-class matrix $S_B$ ( $M \times M$ )
+5. **for all** Class i = 1,2... c **do**
 
-[5] https://en.wikipedia.org/wiki/Linear_discriminant_analysis
+    6. Calculate the within-class matrix for each class $S_{{W}_{i}}$ ( $M \times M$ )
 
-[6] https://papers.nips.cc/paper/2004/file/86ecfcbc1e9f1ae5ee2d71910877da36-Paper.pdf
+    7. Calculate the transforming matrix for each class $W_i$
 
-[7] https://sthalles.github.io/fisher-linear-discriminant/
+    8. Calculate the eigenvalues $\lambda^i$ and eigenvectors $V^i$ for each $W_i$ transformation matrix for the respective class
+
+    9. Sort the eigenvectors in descending order according to their corresponding eigenvalues. The first $k$ eigenvectors will be used as a lower dimensional space ( $V_{k}^{i}$ )
+    10. Project the original data matrix $X$ onto $V_{k}^{i}$
+
+11. **end for** 
