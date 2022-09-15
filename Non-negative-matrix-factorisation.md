@@ -3,11 +3,11 @@
 
 ## How it works
 
-NMF is a way to reduce dimmensionality of a matrix. This is achieved by [[factorising]] the matrix A and creating 2 smaller matrixes which can aproximate A these two matrixes are name W and H.
+NMF is a way to reduce dimmensionality of a matrix. This is achieved by factorising the matrix A and creating 2 smaller matrixes which can aproximate A these two matrixes are name W and H.
 
 $$X \approx WH$$
 
-If the the matrix a is of the size n X m then the new matrixes will be of the size W = n X p and H = p X m. Here p can be what you want based on how acurate you need aproximations to be (traditionally the [[Rank]] of the matrix is a good choice).  Conceptually W can be seen as the most important building blogs that are a part of A and H can be seen as the combination of these blocs that best aproximate A. How good the aproximation is can be computed using the [[frobenius norm]] which can be calculated with truncated [[Singular Value Decomposition]].
+If the the matrix a is of the size n X m then the new matrixes will be of the size W = n X p and H = p X m. Here p can be what you want based on how acurate you need aproximations to be (traditionally the Rank of the matrix is a good choice).  Conceptually W can be seen as the most important building blogs that are a part of A and H can be seen as the combination of these blocs that best aproximate A. How good the aproximation is can be computed using the frobenius norm which can be calculated with truncated Singular Value Decomposition.
 
 
 ## How do we find W and H?
@@ -23,7 +23,7 @@ This means to minimize the difference between the original matrix and the result
 This is not the only way to do this its just a common way there is alot of research being done to find the most effective ways to do it and and also to decide which values to give W and H at the beginning.
 
 ## Whats it used for?
-Its generally used for things Like [[text mining]] and image processing. 
+Its generally used for things Like text mining and image processing. 
 
 
 ## Things to keep in mind
