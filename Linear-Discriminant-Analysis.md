@@ -1,22 +1,25 @@
-__Introduction__:
+### __Introduction__:
 Dimensionality reduction can be aquired through several methods, for instance: linear and non-linear methods. Here, the *linear* method LDA will be presented.
 
-**Why it is important**:
+### **Why it is important**:
 It can be efficient to remove redundant and dependent dimensions by transforming from a higher dimensional space to a lower space without getting the curse of dimensionality[2]. The curse of dimensionality in essence refers to the complications that arise due to having too many dimensions such that the amount of data that needs to be generalized becomes becomes a harder task to accomplish.[3]
 
  
-__Intuition__:
+### __Intuition__:
 #### *Theorem 1: LDA is trying construct a lower dimensional space which maximizes the ratio between **between-class** variance and **within-class** variance, which maximizes class separability.*[2]
 
 ```
 between-class - distance between means of different classes.
-within-class - distance between the mean and the values of each class
+within-class  - distance between the mean and the observations of each class
 ```
 
 
 In one equation, $LDA = \frac{Variance_{BetweenClass}}{Variance_{WithinClass}}$ we need maximize the separability between classes and minimize the separability within classes so as to get the largest value possible.
 
-**Algorithm to compute LDA**:
+
+`(Optional) In other words the matrix required to transform the data matrix into our desired transformation is directly proportional, or dependent, to the inverse of the within-class matrix times the difference between the class means. [10]` `Mathematically -> `$W \propto S_{W}^{-1} (m_2 - m_1)$ `(I don't understand it. If it helps with your understanding congrats)`
+
+### **Algorithm to compute LDA**:
 Now the algorithm for computing LDA will be presented. Formulas will be omitted. They can be found in [2].
 
 1. From a set of $N$ observations $[x_i]^{N}_{i=1}$ , each of which is represented as a row of length $M$. Additionally the observations are stored in the data matrix $X$ ( $N \times M$ )
@@ -30,15 +33,15 @@ Now the algorithm for computing LDA will be presented. Formulas will be omitted.
 9. Project the original data matrix $X$ onto $V_k$ 
 
 
-__Note__:
+### __Note regarding LDA__:
 The algorithm that is shown works for the class-independent technique. In the **class-independent** (CI) only one global transformation matrix is calculated, and all of the observations are projected on the eigenvectors. For the **class-dependent** (CD) technique the within-class matrix, tranformation matrix, eigenvalues and eigenvectors need to be computed. Then each observation should be projected onto the class' lower dimensional space. 
 
-Key takeway: CD is computationally more expensive than CI, and it may affect the singulairty of the within-class matrices.[2] Other sources [8][9] suggest that CD is more precise because the transformation matrix is calculated in terms of the discrimination information that is contained in the respective class, instead of one singular transformation matrix constructed for all the classes.
+*Key takeway*: CD is computationally more expensive than CI, and it may affect the singulairty of the within-class matrices.[2] Other sources [8][9] suggest that CD is more precise because the transformation matrix is calculated in terms of the discrimination information that is contained in the respective class, instead of one singular transformation matrix constructed for all the classes.
 
 
 
 
-**Potential Problems**: (*The problems can be fixed as there are solutions contained in [2], but also other sources*)
+### **Potential Problems**: (*The problems can be fixed as there are solutions contained in [2], but also other sources*)
 
 LDA does not work on non-linearly separable classes - that is, if the means of the classes are approximately equal, then the between-class variance and covariance matrix will be zero, which means that no projection onto a lower dimension will be accomplished.
 
@@ -47,11 +50,11 @@ Another problem which can be encountered while applying LDA is the *Singularity*
 
 
 
-**Assumptions**: 
+### **Assumptions**: 
 For optimal performance, LDA assumes that the data has a normal distribution and that the classes have equal covariances. However, reserach shows that it could also do some decent work without the aforementioned assumptions.[5]
 
 
-**Refs and Further reading**:
+### **Refs and Further reading**:
 
 [1] https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.735.8417&rep=rep1&type=pdf
 
@@ -67,14 +70,17 @@ For optimal performance, LDA assumes that the data has a normal distribution and
 
 [7] https://sthalles.github.io/fisher-linear-discriminant/
 
-
 [8] https://www.eurasip.org/Proceedings/Eusipco/Eusipco2014/HTML/papers/1569926695.pdf
 
 [9] https://journal.xidian.edu.cn/xdxb/EN/abstract/abstract11596.shtml
 
+[10] https://sthalles.github.io/fisher-linear-discriminant/
 
 
-__The math behind__: (gave up - too much to write. Just look at [2]) 
+
+
+#### __The math behind__: (gave up - too much to write. Just look at [2]) 
+
 
 The between-class variance( $S_B$ ):
 
