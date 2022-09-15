@@ -12,7 +12,9 @@ If the the matrix a is of the size n X m then the new matrixes will be of the si
 
 ## How do we find W and H?
 This is essentially a optimization problem where we look for the best possible W and H to aproximate. This can in the case of a rank r factorisation be described like this mathmathically.
-$$ minimize \; ||A-WH||_{F}^2 $$ such that  W $\geq$ 0 and H $\geq$ 0 
+$$ minimize \; ||A-WH||_{F}^2 $$ 
+
+such that  W $\geq$ 0 and H $\geq$ 0 
 
 
 "Almost all NMF algorithms use a two-block coordinate descent scheme (exact or inexact), that is, they optimize alternatively over one of the two factors, W or H, while keeping the other fixed. The reason is that the subproblem in one factor is convex. More precisely, it is a nonnegative least squares problem (NNLS). Many algorithms exist to solve the NNLS problem; and NMF algorithms based on two-block coordinate descent differ by which NNLS algorithm is used."
