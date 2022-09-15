@@ -41,3 +41,5 @@ https://www.nature.com/articles/44565
 https://blog.acolyer.org/2019/02/18/the-why-and-how-of-nonnegative-matrix-factorization/
 
 https://www.geeksforgeeks.org/non-negative-matrix-factorization/
+
+https://towardsdatascience.com/nmf-a-visual-explainer-and-python-implementation-7ecdd73491f8
