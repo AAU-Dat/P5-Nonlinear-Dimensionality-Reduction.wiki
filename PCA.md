@@ -39,7 +39,7 @@ We can now transform the data into the linear combinations we made by $P=(X-\bar
 
 If the data should not be reduced we use N instead of M.
 
-## Sources
+### Sources
 ---
 Christopher M. Bishop. Pattern Recognition and Machine Learning. Information Science
 and Statistics. New York: Springer, 2006. 738 pp. isbn: 978-0-387-31073-2.
