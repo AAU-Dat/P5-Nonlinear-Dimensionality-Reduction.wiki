@@ -39,6 +39,12 @@ We can now transform the data into the linear combinations we made by $P=(X-\bar
 
 If the data should not be reduced we use N instead of M.
 
+### Further understanding
+---
+If the description this video goes over PCA but uses a more grafic approach on PCA
+
+https://www.youtube.com/watch?v=FgakZw6K1QQ
+
 ### Sources
 ---
 Christopher M. Bishop. Pattern Recognition and Machine Learning. Information Science
