@@ -11,12 +11,16 @@ If the the matrix a is of the size n X m then the new matrixes will be of the si
 
 
 ## How do we find W and H?
-This is essentially a optimization problem where we look for the best possible W and H to aproximate. This can in the case of a rank r factorisation be described like this mathmathically. ![[nmf-opt.jpeg]]
+This is essentially a optimization problem where we look for the best possible W and H to aproximate. This can in the case of a rank r factorisation be described like this mathmathically.
 
+$$ minimize  ||A-WH||_{F}^2 $$ 
 
+such that  W $\geq$ 0 and H $\geq$ 0 
+
+This means to minimize the difference between the original matrix and the result of the 2 matrixes that aproximates it. The frobenius norm is what the f stands for and is tool used to tell how alike they are. The actual optimization is often done using the algoritm described below.
 "Almost all NMF algorithms use a two-block coordinate descent scheme (exact or inexact), that is, they optimize alternatively over one of the two factors, W or H, while keeping the other fixed. The reason is that the subproblem in one factor is convex. More precisely, it is a nonnegative least squares problem (NNLS). Many algorithms exist to solve the NNLS problem; and NMF algorithms based on two-block coordinate descent differ by which NNLS algorithm is used."
 
-There is different ways to do it, and also different values to give W and H at the beginning.
+This is not the only way to do this its just a common way there is alot of research being done to find the most effective ways to do it and and also to decide which values to give W and H at the beginning.
 
 ## Whats it used for?
 Its generally used for things Like [[text mining]] and image processing. 
@@ -33,5 +37,9 @@ This technicue requires data which is only positive and is relatively computatio
 
 #### sources
 https://www.nature.com/articles/44565
+
 https://blog.acolyer.org/2019/02/18/the-why-and-how-of-nonnegative-matrix-factorization/
+
 https://www.geeksforgeeks.org/non-negative-matrix-factorization/
+
+https://towardsdatascience.com/nmf-a-visual-explainer-and-python-implementation-7ecdd73491f8
