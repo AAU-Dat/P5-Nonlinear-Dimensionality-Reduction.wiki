@@ -6,29 +6,40 @@ If we only have asked two cells it is easy to visualize in a graph. If we have t
 ### Step 1 Normalising
 ---
 Here we find the average of the column and subtract it from the original column. 
+
 $\bar{x} = \frac{1}{N}\Sigma_{n=1}^N x_n$
 
+N is the number of columns.
 ### Step 2 Covariance matrix
 ---
-Here we calculate the Covariance matrix with the formula $S=1/N(X-\bar{X})(X-\bar{X})^T$
+Here we calculate the Covariance matrix with the formula 
+
+$S=1/N(X-\bar{X})(X-\bar{X})^T$
+
 This finds the ratio between the two sets.
 
 ### Step 3 Eigenvectors and principal components
 ---
-We calculate the eigenvectors and eigenvalues for the Covariance matrix. Where the eigenvectors is $u_1, ... u_N$ and the eigenvalues is $\lambda_1, ..., \lambda_N$. This is found by the formula $Su_i=\lambda_i u_i \; i\in\{1,2,...,N\}$
+We calculate the eigenvectors and eigenvalues for the Covariance matrix. Where the eigenvectors is $u_1, ... u_N$ and the eigenvalues is $\lambda_1, ..., \lambda_N$. This is found by the formula 
+
+$Su_i=\lambda_i u_i  i\in\{1,2,...,N\}$
+
+This step is calculated multiple times, to find the best suitable eigenvectors. 
 
 ### Step 4 Chose M components
 ---
 Sort the eigenvectors in decreasing order, and chose your number M, put the chosen data into a matrix as $M < D$.
 
-### Step 5 Transform data}
+Note if we don't want to reduce the data this step is unnecessary 
+
+### Step 5 Transform data
 
 ---
 We can now transform the data into the linear combinations we made by $P=(X-\bar{X})^TU_{1:M}$
 
+If the data should not be reduced we use N instead of M.
 
-
-##Sources
+## Sources
 ---
 Christopher M. Bishop. Pattern Recognition and Machine Learning. Information Science
 and Statistics. New York: Springer, 2006. 738 pp. isbn: 978-0-387-31073-2.
