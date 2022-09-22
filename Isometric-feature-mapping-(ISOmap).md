@@ -1,6 +1,6 @@
 
-# Attention
-`This section is a whole mumbo jumbo of sentences. I have just put it here to the sake of doing it. The papers are what matter. Order shall be restored until Friday 8:00`
+# Attention - All of this is a note for myself
+`This section is a whole mumbo jumbo of sentences. I have just put it here to the sake of doing it. Order shall be restored until Friday 8:00`
 
 This paper is king >> https://lvdmaaten.github.io/publications/papers/TR_Dimensionality_Reduction_Review_2009.pdf
 
