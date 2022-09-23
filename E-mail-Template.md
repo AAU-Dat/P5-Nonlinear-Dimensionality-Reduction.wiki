@@ -1,32 +1,18 @@
-Hello Alexander,
-
+Hello Alexander
   
+This is the agenda for the meeting on _date_ **time**:
+1. The Minutes of Meeting
+1. Our questions
+1. Planning of next week and meeting
 
-This is the agenda for the meeting on X : YZ. We will discuss:
-
--Walkthrough of what was achieved during the week since last
-
-
--Questions
-
-	
- -The goals for our next meeting
-
-  
-  
-(
-Here are the questions that we refer to in the agenda:
+Our questions:
+- Question 1
+- Question 2
 
 
--X Y Z
-  
-)
-We have attached the Minutes of Meeting (/ Questions). 
-
-  
-
-
-Best regards,
-
+Best regards
 X and Group Dat-5-05
 
+_attached:_
+- Minutes of Meeting
+- Report PDF
