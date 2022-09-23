@@ -1,5 +1,5 @@
 # Minutes of meeting
----
+
 _date_
 
 ### Resume
