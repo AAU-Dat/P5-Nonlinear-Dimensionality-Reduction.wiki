@@ -1,15 +1,15 @@
-#Minutes of meeting
+# Minutes of meeting
+---
+_date_
 
-###date
-
-##Resume
-
-
-##Next meeting
+### Resume
 
 
-##Things group needs to do for next meeting
+### Next meeting
+
+
+### Things group needs to do for next meeting
 
 
 
-##Things supervisor need to do for next meeting
+### Things supervisor need to do for next meeting
