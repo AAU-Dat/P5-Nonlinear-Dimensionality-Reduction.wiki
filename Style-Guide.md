@@ -10,11 +10,11 @@ Should we have rules for wiki format?
 
 ## Python/code
 Names in code may not be abbreviations.  
-Variables and functions use camelCasing. (snake_case seems to be standard python, do we want to use this instead?). Classes use PascalCasing.
+Variables and functions use snake_casing. Classes use PascalCasing.
+
+### Linting
+We use flake8 [[flake8 install guide]]
 
 ## LaTeX/report
-Files and labels use kebab-case / snake_case (Up for discussion)  
-Labels must be prepended with a 3 letter abbreviation of the type the label refers to and a colon. For example a section label would be sec:this-is-a-section-label, or tab:this-is-a-table-label. Make a todo if something is missing the report.
-
-### TODO
-Create a linter or autoformat rules to catch egregious errors.
+Files and labels use hyphen-case.  
+Labels must be prepended with a 3 letter abbreviation of the type the label refers to, and a colon. For example a section label would be sec:this-is-a-section-label, or tab:this-is-a-table-label. Make a todo if something is missing the report.
