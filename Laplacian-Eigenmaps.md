@@ -2,9 +2,6 @@
 ---
 Laplacian eigenmaps, are used to reduce the dimensions and extractung the feature to data points. In the aspect of operation efficiency, it avoids the adjacent map to re-build in the entire dataset after the new point arriving, so greatly reducing the computational complexity
 
-
-The algorithm provides a computationally efficient approach to nonlinear dimensionality reduction that has locality-preserving
-properties and a natural connection to clustering. 
 ### Algorithm
 ---
 
