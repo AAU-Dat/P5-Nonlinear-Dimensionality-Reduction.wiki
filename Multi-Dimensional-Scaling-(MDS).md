@@ -11,3 +11,9 @@ MDS creates the distance matrix in a visually representable way.
 
 ### Sources
 https://www.youtube.com/watch?v=GH4QgpK9_Sc (**REALLY good**)
+
+https://towardsdatascience.com/mds-multidimensional-scaling-smart-way-to-reduce-dimensionality-in-python-7c126984e60b
+
+https://stackabuse.com/guide-to-multidimensional-scaling-in-python-with-scikit-learn/
+
+https://scikit-learn.org/stable/auto_examples/manifold/plot_mds.html
