@@ -44,6 +44,7 @@ Here  follows a draft of the pipeline that we will construct:
 
 
 
+Regarding automation, one can augment the mnist dataset and distort it to a chosen seed(42). What can be automated is the plots and the results that will be given by the pipeline, which means that whatever small change one makes, one will get the plots as well as the model's performance.
 
 **(Optional notes)**
 - Q-Q plot is a probability plot which can be applied on the dataset so as to show how the data is in comparison with the theoretical quantities. One could also standardize the data then show the difference in the Q-Q plot. [6]
