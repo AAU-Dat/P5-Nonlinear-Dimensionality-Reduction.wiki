@@ -15,8 +15,9 @@ Here  follows a draft of the pipeline that we will construct:
 **def clean_data():**
 -  This is not relevant as far as I know. In this source [3] there were some missing values in the dataset, which meant that the job was to clean the data.
 - Something that scikit has is $sklearn.preprocessing$ where one can scale the data. Some of the scaling methods I've seen were MinMax and Standard [4]
-- Something around cardinality could be used [3]. I have not read that or know much more about it, but one could check the source and see if it is usable in our case
-- Removing collinearity. Again [3]
+- (Optional) Something around cardinality could be used [3]. I have not read that or know much more about it, but one could check the source and see if it is usable in our case
+- (Optional) Removing collinearity. Again [3]
+- (Optional) Something that could be useful, in PCA, for example, is to change the number n_components, instead of being 2. One could calculate the percentage of variance, plot it, and see how many dimensions one could choose while preserving a high score of the data. [5] 
 
 
 **def dimension_reduction():**
@@ -42,6 +43,16 @@ Here  follows a draft of the pipeline that we will construct:
 - Relevant for later use. One can use libs such as tensorflow, theano or tensorflow.
 
 
+
+
+**(Optional notes)**
+- Q-Q plot is a probability plot which can be applied on the dataset so as to show how the data is in comparison with the theoretical quantities. One could also standardize the data then show the difference in the Q-Q plot. [6]
+
+- Here is a sweet reference that shows MNIST with PCA + Logistic w/ code, form sklearn:  https://scikit-learn.org/stable/auto_examples/compose/plot_digits_pipe.html
+
+- Ryan has some good resources on implementing for example, PCA(though not mnist) >> https://www.kaggle.com/code/ryanluoli2/complete-guide-to-dimension-reduction-with-pca/notebook  , as well as SVM which is on MNIST >> https://www.kaggle.com/code/ryanluoli2/a-complete-guide-to-support-vector-machine
+
+
 Refs:
 [1] http://yann.lecun.com/exdb/mnist/
 [2] https://www.kaggle.com/competitions/digit-recognizer/data?select=test.csv OR https://www.kaggle.com/datasets/oddrationale/mnist-in-csv
@@ -50,3 +61,7 @@ Refs:
 
 
 [4] https://scikit-learn.org/stable/modules/classes.html#module-sklearn.preprocessing
+
+[5] https://medium.com/analytics-vidhya/a-complete-guide-on-dimensionality-reduction-62d9698013d2
+
+[6] https://www.kaggle.com/code/ryanluoli2/a-complete-guide-to-linear-regression
