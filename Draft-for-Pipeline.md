@@ -10,6 +10,8 @@ Here  follows a draft of the pipeline that we will construct:
 	- Scaling
 	- Sharpening of images
 	- Randomly remove data points
+        - Randomly remove pixels from the data points
+
 3.  Preprocess the data
 	- Rescale from 0~1 to 0~255 for pixel values
 4. Perform dimensionality reduction
