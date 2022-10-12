@@ -5,6 +5,9 @@ This is the agenda for the meeting on _date_ **time**:
 1. Our questions
 1. Planning of next week and meeting
 
+Reading guide:
+
+
 Our questions:
 - Question 1
 - Question 2
