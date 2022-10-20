@@ -1,3 +1,4 @@
+# To-do : Add file an image of the file stucture
 The file structure for this project is taken with inspiration from {https://docs.python-guide.org/writing/structure/}. With regards to the file structure the group has chosen to have a source (**src**) folder, which contains the code for the pipeline. The source files are considered modules, and the group has tried to made the code modular, which makes the code easier to read.
 
 
