@@ -4,7 +4,7 @@ How do we know wether a DR is good or not? One way to evaluate the method throug
 A factor, which has tried to formalize the efficiency of a DR method, is *Kruskal's stress*. Kruskal's stress evaluates based on how good the method preserves the dissimilarities between data samples(before and after embedding), which means that the methods that distort the dataset are considered bad (1). An example of distortion in the case of Isomap is given in page 54 in (1).
 
 
-We can try to test the dev set with different amounts of (samples x components) to show that Isomap performs worse than PCA on MNSIT. Ref (1) says that Isomap may perform poorly on real-world data sets as opposed to artificial sets such as the Swiss Roll.
+We can try to test the dev set with different amounts of (samples x components) to show that Isomap performs worse than PCA on MNSIT. Ref (1) says that Isomap may perform poorly on real-world data sets as opposed to artificial sets such as the Swiss Roll. Ray has tried on the raw data set, yielding usually about 30% accuracy given the first 10000 samples. On 20000 samples the program crashed. It means that either the computer is bad, or that there is a need for more pre-processing/optimizations in order to use the whole dataset.
 
 
 
